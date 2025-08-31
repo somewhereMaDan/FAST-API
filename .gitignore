@@ -1,0 +1,9 @@
+# Ignore environment files
+.env
+
+# Ignore certificate files
+ca.pem
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
